@@ -8,16 +8,6 @@
     "build": "vite build",
     "preview": "vite preview"
   },
-  "pnpm": {
-    "supportedArchitectures": {
-      "os": [
-        "win32"
-      ],
-      "cpu": [
-        "x64"
-      ]
-    }
-  },
   "dependencies": {
     "framer-motion": "^11.11.17",
     "react": "^18.3.1",
